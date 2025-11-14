@@ -1,7 +1,6 @@
-## Windows:
-### Install libraries:
+Depending on the python installation, `py` may need to be replaced with `python` or `python3`. It is also recommended to create a virtual environment with `py -m venv .venv`
+## Installing Libraries
 `pip install -r requirements.txt`
 
-### Build and run:
+## Building and Running
 `py src/app.py`
-- if `py` doesnt work, try `python` or `python3`
